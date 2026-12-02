@@ -342,13 +342,13 @@
 // //     }
 // //   }
 
-// // import React, { useContext, useEffect, useState } from "react";
-// // import { useNavigate, useParams } from "react-router-dom";
-// // import { AppContext } from "../context/AppContextProvider";
-// // import RealatedDoc from "./RealatedDoc";
-// // import { toast } from "react-toastify";
-// // import axios from "axios";
-// // import { assets } from "../assets/assets.js";
+// import React, { useContext, useEffect, useState } from "react";
+// import { useNavigate, useParams } from "react-router-dom";
+// import { AppContext } from "../context/AppContextProvider";
+// import RealatedDoc from "./RealatedDoc";
+// import { toast } from "react-toastify";
+// import axios from "axios";
+// import { assets } from "../assets/assets.js";
 
 
 
@@ -494,7 +494,13 @@
 
 // // export default Appoinment;
 
-
+import React, { useContext, useEffect, useState } from "react";
+import { useNavigate, useParams } from "react-router-dom";
+import { AppContext } from "../context/AppContextProvider";
+import RealatedDoc from "./RealatedDoc";
+import { toast } from "react-toastify";
+import axios from "axios";
+import { assets } from "../assets/assets.js";
 
 const Appoinment = () => {
 
